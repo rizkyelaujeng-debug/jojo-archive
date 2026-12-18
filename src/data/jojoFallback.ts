@@ -232,6 +232,45 @@ export const JOJO_FALLBACK_ANIMES: JikanAnime[] = [
       { mal_id: 37, type: 'anime', name: 'Supernatural' },
     ],
   },
+  {
+    mal_id: 61467,
+    url: 'https://myanimelist.net/anime/61467/JoJo_no_Kimyou_na_Bouken_Part_7__Steel_Ball_Run',
+    images: {
+      jpg: {
+        image_url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg',
+        large_image_url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg',
+      },
+      webp: {
+        image_url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg',
+        large_image_url: 'https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg',
+      },
+    },
+    title: 'JoJo no Kimyou na Bouken Part 7: Steel Ball Run',
+    title_english: "JoJo's Bizarre Adventure: Steel Ball Run",
+    title_japanese: 'ジョジョの奇妙な冒険 スティール・ボール・ラン',
+    type: 'TV',
+    source: 'Manga',
+    episodes: null,
+    status: 'Currently Airing',
+    aired: { string: '2026 to ?' },
+    duration: '24 min per ep',
+    rating: 'R - 17+ (violence & profanity)',
+    score: 9.1,
+    scored_by: 120000,
+    rank: 15,
+    popularity: 210,
+    synopsis:
+      'Berlatar Amerika Serikat tahun 1890, mantan joki lumpuh Johnny Joestar dan algojo misterius Gyro Zeppeli mengikuti balapan kuda lintas benua Steel Ball Run demi hadiah 50 juta dolar dan rahasia teknik Spin serta Holy Corpse.',
+    background: null,
+    season: null,
+    year: 2026,
+    studios: [{ mal_id: 287, name: 'David Production' }],
+    genres: [
+      { mal_id: 1, type: 'anime', name: 'Action' },
+      { mal_id: 2, type: 'anime', name: 'Adventure' },
+      { mal_id: 37, type: 'anime', name: 'Supernatural' },
+    ],
+  },
 ];
 
 export const JOJO_FALLBACK_CHARACTERS: JikanCharacterDetail[] = [

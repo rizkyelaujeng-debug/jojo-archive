@@ -4,7 +4,7 @@ import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { JOJO_STANDS, type JoJoStand, type StandAlignment, type StandGrade } from '../data/jojoStands';
 
-type PartFilter = 'ALL' | 'Part 3' | 'Part 4' | 'Part 5' | 'Part 6';
+type PartFilter = 'ALL' | 'Part 3' | 'Part 4' | 'Part 5' | 'Part 6' | 'Part 7';
 type AlignmentFilter = 'ALL' | StandAlignment;
 
 const GRADE_PERCENT: Record<StandGrade, number> = {
@@ -64,7 +64,7 @@ export function StandsPage() {
           <span>Manifestasi Jiwa</span>
         </Badge>
         <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-[#F5F0E6]">
-          Ensiklopedia Stand (Part 3–6)
+          Ensiklopedia Stand (Part 3–7)
         </h1>
         <p className="text-sm text-stone-400 max-w-2xl">
           Jelajahi daftar Stand ikonik, penggunanya, kemampuan khusus, serta parameter statistik (A–E).
@@ -102,7 +102,7 @@ export function StandsPage() {
 
           <span className="hidden sm:inline-block text-stone-700 mx-1">|</span>
 
-          {(['ALL', 'Part 3', 'Part 4', 'Part 5', 'Part 6'] as const).map((part) => (
+          {(['ALL', 'Part 3', 'Part 4', 'Part 5', 'Part 6', 'Part 7'] as const).map((part) => (
             <button
               key={part}
               type="button"

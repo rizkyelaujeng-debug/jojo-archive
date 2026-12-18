@@ -6,7 +6,7 @@ export interface JoJoStand {
   name: string;
   japaneseName: string;
   user: string;
-  part: 'Part 3' | 'Part 4' | 'Part 5' | 'Part 6';
+  part: 'Part 3' | 'Part 4' | 'Part 5' | 'Part 6' | 'Part 7';
   alignment: StandAlignment;
   type: string;
   battleCry?: string;
@@ -506,5 +506,92 @@ export const JOJO_STANDS: JoJoStand[] = [
     ability:
       'Mempercepat aliran waktu seluruh alam semesta secara eksponensial hingga mencapai titik reset semesta baru.',
     stats: { power: 'B', speed: '∞', range: 'C', stamina: 'A', precision: 'C', potential: 'A' },
+  },
+
+  // ================= PART 7: STEEL BALL RUN =================
+  {
+    id: 'tusk',
+    name: 'Tusk (Act 1–4)',
+    japaneseName: 'タスク',
+    user: 'Johnny Joestar',
+    part: 'Part 7',
+    alignment: 'Ally',
+    type: 'Evolving / Spin',
+    battleCry: 'CHUMIMIII~N! / ORA ORA ORA!',
+    ability:
+      'Memanfaatkan energi rotasi Spin pada kuku Johnny sebagai peluru hingga mencapai Act 4 yang mampu menembus dimensi dengan Infinite Rotation.',
+    stats: { power: 'A', speed: 'B', range: 'A', stamina: 'A', precision: 'B', potential: 'A' },
+  },
+  {
+    id: 'ball-breaker',
+    name: 'Ball Breaker',
+    japaneseName: 'ボール・ブレイカー',
+    user: 'Gyro Zeppeli',
+    part: 'Part 7',
+    alignment: 'Ally',
+    type: 'Golden Spin',
+    ability:
+      'Manifestasi teknik Super Spin keluarga Zeppeli yang menyalurkan energi rotasi tak terbatas melalui Steel Ball dan menembus penghalang antar-dimensi.',
+    stats: { power: 'A', speed: 'A', range: 'D', stamina: 'B', precision: 'C', potential: 'B' },
+  },
+  {
+    id: 'cream-starter',
+    name: 'Cream Starter',
+    japaneseName: 'クリーム・スターター',
+    user: 'Hot Pants',
+    part: 'Part 7',
+    alignment: 'Ally',
+    type: 'Materialized / Spray',
+    ability:
+      'Botol semprot yang mengubah daging menjadi busa krim untuk menyembuhkan luka, menyamar, atau menyumbat organ pernapasan lawan.',
+    stats: { power: 'D', speed: 'C', range: 'C', stamina: 'B', precision: 'E', potential: 'B' },
+  },
+  {
+    id: 'd4c',
+    name: 'Dirty Deeds Done Dirt Cheap (D4C)',
+    japaneseName: 'いともたやすく行われるえげつない行為',
+    user: 'Funny Valentine',
+    part: 'Part 7',
+    alignment: 'Enemy',
+    type: 'Dimensional Travel',
+    ability:
+      'Memungkinkan Valentine berpindah antar-dimensi paralel dan memanggil versi dirinya dari dunia lain. Dengan Love Train, ia memantulkan segala kemalangan.',
+    stats: { power: 'A', speed: 'A', range: 'C', stamina: 'A', precision: 'A', potential: 'A' },
+  },
+  {
+    id: 'scary-monsters',
+    name: 'Scary Monsters',
+    japaneseName: 'スケアリー・モンスターズ',
+    user: 'Diego Brando',
+    part: 'Part 7',
+    alignment: 'Enemy',
+    type: 'Transformation / Dino',
+    ability:
+      'Mengubah Diego maupun makhluk hidup lain di sekitarnya menjadi dinosaurus dengan kecepatan, indra tajam, dan cakar mematikan.',
+    stats: { power: 'B', speed: 'B', range: 'D', stamina: 'A', precision: 'C', potential: 'B' },
+  },
+  {
+    id: 'mandom',
+    name: 'Mandom',
+    japaneseName: 'マンダム',
+    user: 'Ringo Roadagain',
+    part: 'Part 7',
+    alignment: 'Enemy',
+    type: 'Time Rewind',
+    ability:
+      'Memutar balik waktu seluruh dunia tepat 6 detik ke belakang saat Ringo memutar jam tangannya, sementara ingatan semua orang tetap utuh.',
+    stats: { power: '?', speed: 'A', range: '?', stamina: '?', precision: '?', potential: '?' },
+  },
+  {
+    id: 'catch-the-rainbow',
+    name: 'Catch the Rainbow',
+    japaneseName: 'キャッチ・ザ・レインボー',
+    user: 'Blackmore',
+    part: 'Part 7',
+    alignment: 'Enemy',
+    type: 'Wearable / Weather',
+    ability:
+      'Berbentuk topeng yang memungkinkan Blackmore membekukan tetesan air hujan di udara menjadi pijakan maupun bilah tajam mematikan.',
+    stats: { power: 'C', speed: 'C', range: 'B', stamina: 'B', precision: 'D', potential: 'D' },
   },
 ];
