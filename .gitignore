@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local personal documentation
+Laporan_Final_Submission_Joestar_Archive.docx
